@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T19:58:40.194742+01:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T21:54:25.050943+01:00",
+  "date": "2026-12-10",
   "parser_version": "final-1.1",
   "tracked_product_count": 26,
   "results": [
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -38,8 +38,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -67,12 +67,12 @@
       "price_method": "fixed_pack_weight",
       "warnings": [],
       "barcode": "8600197390087",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -104,8 +104,41 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
+      "parser_version": "final-1.1",
+      "source_id": "maxi",
+      "store": "Maxi",
+      "source_scope": "full",
+      "product_id": "luk",
+      "product": "Crni luk",
+      "category": "Povrće",
+      "matched_product": "Luk crni domaci",
+      "source_category": "Sveže voće i povrće",
+      "store_format": "Maxi",
+      "price": 49.99,
+      "regular_price": 59.99,
+      "sale_price": 49.99,
+      "is_sale": true,
+      "discount_pct": 16.7,
+      "target": 50,
+      "unit": "RSD/kg",
+      "status": "KUPI",
+      "package": {
+        "kg": null,
+        "l": null,
+        "count": null,
+        "variable_weight": false
+      },
+      "price_method": "sold_by_kg",
+      "warnings": [],
+      "barcode": "0000002808402",
+      "price_list_date": "10-12-2026",
+      "stale": false
+    },
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -137,43 +170,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
-      "parser_version": "final-1.1",
-      "source_id": "maxi",
-      "store": "Maxi",
-      "source_scope": "full",
-      "product_id": "jogurt",
-      "product": "Jogurt",
-      "category": "Mlečno",
-      "matched_product": "Jogurt 2,8% mm Dukat 1kg",
-      "source_category": "Mleko, mlečni i mešoviti proizvodi, jaja",
-      "store_format": "Maxi",
-      "price": 99.99,
-      "regular_price": 181.49,
-      "sale_price": 99.99,
-      "is_sale": true,
-      "discount_pct": 44.9,
-      "target": 130,
-      "unit": "RSD/l",
-      "status": "KUPI",
-      "package": {
-        "kg": 1.0,
-        "l": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price_method": "dairy_kg_as_l_approx",
-      "warnings": [
-        "kg_used_as_liter_approx"
-      ],
-      "barcode": "8606002116866",
-      "price_list_date": "09-12-2026",
-      "stale": false
-    },
-    {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -207,8 +205,43 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
+      "parser_version": "final-1.1",
+      "source_id": "maxi",
+      "store": "Maxi",
+      "source_scope": "full",
+      "product_id": "jogurt",
+      "product": "Jogurt",
+      "category": "Mlečno",
+      "matched_product": "Jogurt 0.5%mm Maxi 1kg",
+      "source_category": "Mleko, mlečni i mešoviti proizvodi, jaja",
+      "store_format": "Maxi",
+      "price": 107.99,
+      "regular_price": 107.99,
+      "sale_price": null,
+      "is_sale": false,
+      "discount_pct": null,
+      "target": 130,
+      "unit": "RSD/l",
+      "status": "KUPI",
+      "package": {
+        "kg": 1.0,
+        "l": null,
+        "count": null,
+        "variable_weight": false
+      },
+      "price_method": "dairy_kg_as_l_approx",
+      "warnings": [
+        "kg_used_as_liter_approx"
+      ],
+      "barcode": "8600197211139",
+      "price_list_date": "10-12-2026",
+      "stale": false
+    },
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -240,8 +273,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -269,12 +302,12 @@
       "price_method": "per_piece",
       "warnings": [],
       "barcode": "8600197473315",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -306,8 +339,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -337,12 +370,12 @@
         "official_unit_mismatch"
       ],
       "barcode": "8606112083102",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -370,12 +403,12 @@
       "price_method": "official_unit_fallback",
       "warnings": [],
       "barcode": "8600197473322",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -407,8 +440,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -440,8 +473,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -452,11 +485,11 @@
       "matched_product": "Filet lososa kom",
       "source_category": "Sveža i prerađena riba",
       "store_format": "Maxi",
-      "price": 679.99,
+      "price": 499.99,
       "regular_price": 679.99,
-      "sale_price": null,
-      "is_sale": false,
-      "discount_pct": null,
+      "sale_price": 499.99,
+      "is_sale": true,
+      "discount_pct": 26.5,
       "target": 700,
       "unit": "RSD/kg",
       "status": "KUPI",
@@ -469,12 +502,45 @@
       "price_method": "sold_by_kg",
       "warnings": [],
       "barcode": "8605026203194",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
+      "parser_version": "final-1.1",
+      "source_id": "maxi",
+      "store": "Maxi",
+      "source_scope": "full",
+      "product_id": "pasulj",
+      "product": "Pasulj",
+      "category": "Osnovno",
+      "matched_product": "Pasulj Gradistanac",
+      "source_category": "Mahunarke",
+      "store_format": "Maxi",
+      "price": 199.99,
+      "regular_price": 219.99,
+      "sale_price": 199.99,
+      "is_sale": true,
+      "discount_pct": 9.1,
+      "target": 250,
+      "unit": "RSD/kg",
+      "status": "KUPI",
+      "package": {
+        "kg": null,
+        "l": null,
+        "count": null,
+        "variable_weight": false
+      },
+      "price_method": "sold_by_kg",
+      "warnings": [],
+      "barcode": "0000002807461",
+      "price_list_date": "10-12-2026",
+      "stale": false
+    },
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -506,41 +572,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
-      "parser_version": "final-1.1",
-      "source_id": "maxi",
-      "store": "Maxi",
-      "source_scope": "full",
-      "product_id": "pasulj",
-      "product": "Pasulj",
-      "category": "Osnovno",
-      "matched_product": "Pasulj Gradistanac",
-      "source_category": "Mahunarke",
-      "store_format": "Maxi",
-      "price": 219.99,
-      "regular_price": 219.99,
-      "sale_price": null,
-      "is_sale": false,
-      "discount_pct": null,
-      "target": 250,
-      "unit": "RSD/kg",
-      "status": "KUPI",
-      "package": {
-        "kg": null,
-        "l": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price_method": "sold_by_kg",
-      "warnings": [],
-      "barcode": "0000002807461",
-      "price_list_date": "09-12-2026",
-      "stale": false
-    },
-    {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -572,8 +605,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -605,8 +638,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -634,12 +667,12 @@
       "price_method": "fixed_pack_weight",
       "warnings": [],
       "barcode": "5949065041823",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -671,8 +704,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -704,8 +737,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -733,12 +766,12 @@
       "price_method": "sold_by_kg",
       "warnings": [],
       "barcode": "8606108096505",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -766,12 +799,12 @@
       "price_method": "sold_by_kg",
       "warnings": [],
       "barcode": "0000002808586",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -803,8 +836,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -834,12 +867,12 @@
         "official_unit_mismatch"
       ],
       "barcode": "8590421051894",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -871,8 +904,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -900,12 +933,12 @@
       "price_method": "per_piece",
       "warnings": [],
       "barcode": "8600197254808",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -916,11 +949,11 @@
       "matched_product": "Sargarepa domaca",
       "source_category": "Sveže voće i povrće",
       "store_format": "Maxi",
-      "price": 49.99,
-      "regular_price": 79.99,
-      "sale_price": 49.99,
-      "is_sale": true,
-      "discount_pct": 37.5,
+      "price": 74.99,
+      "regular_price": 74.99,
+      "sale_price": null,
+      "is_sale": false,
+      "discount_pct": null,
       "target": 100,
       "unit": "RSD/kg",
       "status": "KUPI",
@@ -933,12 +966,12 @@
       "price_method": "sold_by_kg",
       "warnings": [],
       "barcode": "0000002820628",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -970,8 +1003,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1003,8 +1036,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -1012,14 +1045,14 @@
       "product_id": "secer",
       "product": "Šećer",
       "category": "Osnovno",
-      "matched_product": "Secer kristal Maxi 1kg",
+      "matched_product": "Secer kristal beli Sunoko 1kg ",
       "source_category": "Šećer i med",
       "store_format": "Maxi",
-      "price": 98.99,
-      "regular_price": 98.99,
-      "sale_price": null,
-      "is_sale": false,
-      "discount_pct": null,
+      "price": 92.99,
+      "regular_price": 99.99,
+      "sale_price": 92.99,
+      "is_sale": true,
+      "discount_pct": 7.0,
       "target": 100,
       "unit": "RSD/kg",
       "status": "KUPI",
@@ -1031,13 +1064,13 @@
       },
       "price_method": "fixed_pack_weight",
       "warnings": [],
-      "barcode": "8600197349382",
-      "price_list_date": "09-12-2026",
+      "barcode": "8606103146014",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -1065,45 +1098,45 @@
       "price_method": "fixed_pack_weight",
       "warnings": [],
       "barcode": "8606028000897",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
       "source_scope": "full",
-      "product_id": "sardina",
-      "product": "Sardina konzerva",
-      "category": "Riba",
-      "matched_product": "Sardina u ulju La Perla 125g",
-      "source_category": "Sveža i prerađena riba",
+      "product_id": "ulje",
+      "product": "Suncokretovo ulje",
+      "category": "Osnovno",
+      "matched_product": "Ulje suncokretovo Maxi 1l",
+      "source_category": "Ulja i masti",
       "store_format": "Maxi",
-      "price": 129.99,
-      "regular_price": 169.99,
-      "sale_price": 129.99,
+      "price": 176.99,
+      "regular_price": 184.99,
+      "sale_price": 176.99,
       "is_sale": true,
-      "discount_pct": 23.5,
-      "target": 120,
-      "unit": "RSD/kom",
+      "discount_pct": 4.3,
+      "target": 170,
+      "unit": "RSD/l",
       "status": "BLIZU",
       "package": {
-        "kg": 0.125,
-        "l": null,
+        "kg": null,
+        "l": 1.0,
         "count": null,
         "variable_weight": false
       },
-      "price_method": "per_piece",
+      "price_method": "fixed_pack_volume",
       "warnings": [],
-      "barcode": "4006795818154",
-      "price_list_date": "09-12-2026",
+      "barcode": "8600197359480",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1135,41 +1168,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
-      "parser_version": "final-1.1",
-      "source_id": "maxi",
-      "store": "Maxi",
-      "source_scope": "full",
-      "product_id": "ulje",
-      "product": "Suncokretovo ulje",
-      "category": "Osnovno",
-      "matched_product": "Ulje suncokretovo Maxi 1l",
-      "source_category": "Ulja i masti",
-      "store_format": "Maxi",
-      "price": 184.99,
-      "regular_price": 184.99,
-      "sale_price": null,
-      "is_sale": false,
-      "discount_pct": null,
-      "target": 170,
-      "unit": "RSD/l",
-      "status": "BLIZU",
-      "package": {
-        "kg": null,
-        "l": 1.0,
-        "count": null,
-        "variable_weight": false
-      },
-      "price_method": "fixed_pack_volume",
-      "warnings": [],
-      "barcode": "8600197359480",
-      "price_list_date": "09-12-2026",
-      "stale": false
-    },
-    {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -1197,12 +1197,12 @@
       "price_method": "sold_by_kg",
       "warnings": [],
       "barcode": "8606112915793",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1234,41 +1234,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
-      "parser_version": "final-1.1",
-      "source_id": "maxi",
-      "store": "Maxi",
-      "source_scope": "full",
-      "product_id": "luk",
-      "product": "Crni luk",
-      "category": "Povrće",
-      "matched_product": "Luk crni domaci",
-      "source_category": "Sveže voće i povrće",
-      "store_format": "Maxi",
-      "price": 59.99,
-      "regular_price": 59.99,
-      "sale_price": null,
-      "is_sale": false,
-      "discount_pct": null,
-      "target": 50,
-      "unit": "RSD/kg",
-      "status": "CEKAJ",
-      "package": {
-        "kg": null,
-        "l": null,
-        "count": null,
-        "variable_weight": false
-      },
-      "price_method": "sold_by_kg",
-      "warnings": [],
-      "barcode": "0000002808402",
-      "price_list_date": "09-12-2026",
-      "stale": false
-    },
-    {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -1296,12 +1263,12 @@
       "price_method": "pack_count",
       "warnings": [],
       "barcode": "8600197486506",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1333,8 +1300,41 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
+      "parser_version": "final-1.1",
+      "source_id": "maxi",
+      "store": "Maxi",
+      "source_scope": "full",
+      "product_id": "batak_karabatak",
+      "product": "Pileći batak / karabatak",
+      "category": "Meso",
+      "matched_product": "Domaci pileci batak i karabatak",
+      "source_category": "Sveže i prerađeno meso",
+      "store_format": "Maxi",
+      "price": 339.99,
+      "regular_price": 439.99,
+      "sale_price": 339.99,
+      "is_sale": true,
+      "discount_pct": 22.7,
+      "target": 300,
+      "unit": "RSD/kg",
+      "status": "CEKAJ",
+      "package": {
+        "kg": null,
+        "l": null,
+        "count": null,
+        "variable_weight": false
+      },
+      "price_method": "sold_by_kg",
+      "warnings": [],
+      "barcode": "0000002820621",
+      "price_list_date": "10-12-2026",
+      "stale": false
+    },
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1366,24 +1366,24 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
       "source_scope": "full",
-      "product_id": "batak_karabatak",
-      "product": "Pileći batak / karabatak",
+      "product_id": "pileci_file",
+      "product": "Pileći file",
       "category": "Meso",
-      "matched_product": "Domaci pileci batak i karabatak",
+      "matched_product": "Domaci pileci file",
       "source_category": "Sveže i prerađeno meso",
       "store_format": "Maxi",
-      "price": 439.99,
-      "regular_price": 439.99,
-      "sale_price": null,
-      "is_sale": false,
-      "discount_pct": null,
-      "target": 300,
+      "price": 749.99,
+      "regular_price": 839.99,
+      "sale_price": 749.99,
+      "is_sale": true,
+      "discount_pct": 10.7,
+      "target": 500,
       "unit": "RSD/kg",
       "status": "CEKAJ",
       "package": {
@@ -1394,13 +1394,13 @@
       },
       "price_method": "sold_by_kg",
       "warnings": [],
-      "barcode": "0000002820621",
-      "price_list_date": "09-12-2026",
+      "barcode": "0000002820644",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1432,41 +1432,41 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
       "source_scope": "full",
-      "product_id": "pileci_file",
-      "product": "Pileći file",
-      "category": "Meso",
-      "matched_product": "Domaci pileci file",
-      "source_category": "Sveže i prerađeno meso",
+      "product_id": "sardina",
+      "product": "Sardina konzerva",
+      "category": "Riba",
+      "matched_product": "Sardina u bilj.ulju&limun Maxi 105g",
+      "source_category": "Sveža i prerađena riba",
       "store_format": "Maxi",
-      "price": 839.99,
-      "regular_price": 839.99,
+      "price": 149.99,
+      "regular_price": 149.99,
       "sale_price": null,
       "is_sale": false,
       "discount_pct": null,
-      "target": 500,
-      "unit": "RSD/kg",
+      "target": 120,
+      "unit": "RSD/kom",
       "status": "CEKAJ",
       "package": {
-        "kg": null,
+        "kg": 0.105,
         "l": null,
         "count": null,
         "variable_weight": false
       },
-      "price_method": "sold_by_kg",
+      "price_method": "per_piece",
       "warnings": [],
-      "barcode": "0000002820644",
-      "price_list_date": "09-12-2026",
+      "barcode": "8600197459425",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -1496,12 +1496,12 @@
         "official_unit_mismatch"
       ],
       "barcode": "8600197455526",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1533,8 +1533,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1566,8 +1566,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "maxi",
       "store": "Maxi",
@@ -1578,11 +1578,11 @@
       "matched_product": "Svinjska rebra BBQ 600g",
       "source_category": "Sveže i prerađeno meso",
       "store_format": "Maxi",
-      "price": 1499.98,
+      "price": 1833.32,
       "regular_price": 1833.32,
-      "sale_price": 1499.98,
-      "is_sale": true,
-      "discount_pct": 18.2,
+      "sale_price": null,
+      "is_sale": false,
+      "discount_pct": null,
       "target": 500,
       "unit": "RSD/kg",
       "status": "CEKAJ",
@@ -1597,12 +1597,12 @@
         "official_unit_mismatch"
       ],
       "barcode": "8600197460810",
-      "price_list_date": "09-12-2026",
+      "price_list_date": "10-12-2026",
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1634,8 +1634,8 @@
       "stale": false
     },
     {
-      "date": "2026-12-09",
-      "generated_at": "2026-12-09T19:58:40.194742+01:00",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T21:54:25.050943+01:00",
       "parser_version": "final-1.1",
       "source_id": "lidl",
       "store": "Lidl",
@@ -1698,7 +1698,7 @@
       "barcode": "8605044506505",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -1732,7 +1732,7 @@
       "barcode": "8606102940392",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -1766,7 +1766,7 @@
       "barcode": "8600378000408",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -1800,7 +1800,7 @@
       "barcode": "8606104395237",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-15",
@@ -1870,7 +1870,7 @@
       "barcode": "8605044521546",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -1904,7 +1904,7 @@
       "barcode": "0000000061404",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -1938,7 +1938,7 @@
       "barcode": "8606017952732",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -1972,7 +1972,7 @@
       "barcode": "0000000000314",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2006,7 +2006,7 @@
       "barcode": "8605044507564",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2040,7 +2040,7 @@
       "barcode": "8606105387828",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2074,7 +2074,7 @@
       "barcode": "3092830003648",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2108,7 +2108,7 @@
       "barcode": "8606017955740",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2142,7 +2142,7 @@
       "barcode": "0000002049020",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2176,7 +2176,7 @@
       "barcode": "0000000029754",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2210,7 +2210,7 @@
       "barcode": "0000002049055",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2244,7 +2244,7 @@
       "barcode": "0000000054813",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2278,7 +2278,7 @@
       "barcode": "8606016003800",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-15",
@@ -2348,7 +2348,7 @@
       "barcode": "0000000065383",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2382,7 +2382,7 @@
       "barcode": "0000000000679",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2416,7 +2416,7 @@
       "barcode": "8606104282087",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2450,7 +2450,7 @@
       "barcode": "8606018925421",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2484,7 +2484,7 @@
       "barcode": "0000000008007",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     },
     {
       "date": "2026-10-21",
@@ -2518,7 +2518,7 @@
       "barcode": "0000000008004",
       "price_list_date": "20-10-2026",
       "stale": true,
-      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
+      "source_error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb"
     }
   ],
   "sources": [
@@ -2540,7 +2540,7 @@
       "enabled": true,
       "ok": true,
       "used_url": "https://tsmdelhaizeserbia.delhaize.rs/PublicDoc/cene_proizvoda_Delhaize.csv",
-      "downloaded_rows": 137135,
+      "downloaded_rows": 137144,
       "usable_current_rows": 6633,
       "selected_results": 24,
       "scope": "full",
@@ -2551,7 +2551,7 @@
       "store": "Aman",
       "enabled": true,
       "ok": false,
-      "error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb",
+      "error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb",
       "carried_previous_results": 23,
       "scope": "full",
       "note": ""

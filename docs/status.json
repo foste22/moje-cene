@@ -17,7 +17,7 @@
     "enabled": true,
     "ok": true,
     "used_url": "https://tsmdelhaizeserbia.delhaize.rs/PublicDoc/cene_proizvoda_Delhaize.csv",
-    "downloaded_rows": 137135,
+    "downloaded_rows": 137144,
     "usable_current_rows": 6633,
     "selected_results": 24,
     "scope": "full",
@@ -28,7 +28,7 @@
     "store": "Aman",
     "enabled": true,
     "ok": false,
-    "error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 404 Client Error: Not Found for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 404 Client Error: NOT FOUND for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb",
+    "error": "https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv: 403 Client Error: Forbidden for url: https://data.gov.rs/s/resources/cenovnici-proizvoda-prema-pravilniku-o-uslovima-sadrzaju-i-nacinu-objavljivanja-cenovnika-aman-d-o-o/20260910-073326/cene-proizvoda-aman-doo.csv | https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb: 403 Client Error: Forbidden for url: https://data.gov.rs/sr/datasets/r/90465a2b-ad9f-4c42-b727-4bbc2bcbd7bb",
     "carried_previous_results": 23,
     "scope": "full",
     "note": ""
