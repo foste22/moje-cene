@@ -17,8 +17,8 @@
     "enabled": true,
     "ok": true,
     "used_url": "https://tsmdelhaizeserbia.delhaize.rs/PublicDoc/cene_proizvoda_Delhaize.csv",
-    "downloaded_rows": 137144,
-    "usable_current_rows": 6633,
+    "downloaded_rows": 137134,
+    "usable_current_rows": 6629,
     "selected_results": 24,
     "scope": "full",
     "note": ""
@@ -38,7 +38,7 @@
     "store": "DIS",
     "enabled": true,
     "ok": false,
-    "error": "https://www.dis.rs/: DIS weekly-action block yielded no products",
+    "error": "https://www.dis.rs/: DIS action period could not be parsed",
     "carried_previous_results": 2,
     "scope": "action_only",
     "note": "DIS je uključen preko zvaničnog sajta; prikazuju se samo aktuelne akcijske ponude koje sajt javno objavljuje, ne kompletan redovan cenovnik."
