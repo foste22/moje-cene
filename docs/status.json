@@ -38,7 +38,7 @@
     "store": "DIS",
     "enabled": true,
     "ok": false,
-    "error": "https://www.dis.rs/: DIS action period could not be parsed",
+    "error": "https://www.dis.rs/: 502 Server Error: Bad Gateway for url: https://www.dis.rs/",
     "carried_previous_results": 2,
     "scope": "action_only",
     "note": "DIS je uključen preko zvaničnog sajta; prikazuju se samo aktuelne akcijske ponude koje sajt javno objavljuje, ne kompletan redovan cenovnik."
